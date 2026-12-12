@@ -1,0 +1,17 @@
+{
+  "name": "opensme-egypt",
+  "version": "0.1.0",
+  "description": "Free, open-source invoicing, inventory and manufacturing costing for small businesses in Egypt and the Middle East. Arabic/English, RTL, EGP.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs 8080",
+    "test": "node --test tests/*.test.js",
+    "check": "node scripts/check-syntax.mjs && node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["invoicing", "inventory", "manufacturing", "costing", "egypt", "arabic", "rtl", "sme", "egp"]
+}
